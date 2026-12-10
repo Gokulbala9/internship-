@@ -1,0 +1,30 @@
+MedCare Pharmacy & Medical Management System — Official Knowledge Base
+
+1. Store Overview & Licensing
+MedCare Pharmacy & Medical Store is located at 42, Anna Salai, Teynampet, Chennai - 600018.
+Drug License (DL) Number: TN-CHE-20B/21B-10482. GSTIN: 33AABCM4829K1Z5. Contact Phone: +91 98401 22445.
+Default expiry warning threshold is 60 days before the medicine expiry month.
+
+2. Medicine Inventory & Stock Rules
+Dolo 650mg Tablet (Paracetamol IP 650mg, Micro Labs) is an OTC tablet stored in Rack R1-A1, Batch DL2611A, MRP ₹33.75, Purchase Rate ₹24.50, GST 12%, current stock 85, minimum stock 20.
+Augmentin 625 Duo Tablet (Amoxycillin 500mg + Clavulanic Acid 125mg, GSK) is a Schedule H1 antibiotic stored in Rack R1-B2, MRP ₹223.15, GST 12%, current stock 32, minimum stock 15.
+Azithral 500 Tablet (Azithromycin 500mg, Alembic) is a Schedule H1 tablet stored in Rack R1-B4, MRP ₹119.50, current stock 9 (Low Stock), minimum stock 15.
+Pan-D Capsule (Pantoprazole 40mg + Domperidone 30mg SR, Alkem) is a Schedule H capsule stored in Rack R2-A1, MRP ₹204.00, current stock 44.
+Glycomet-GP 1 Tablet (Glimepiride 1mg + Metformin 500mg SR, USV) is a Schedule H diabetes medicine stored in Rack R2-C3, MRP ₹136.80, current stock 18, expiring soon.
+Ascoril LS Syrup 100ml (Glenmark) is a Schedule H cough syrup in Rack R3-S1, MRP ₹128.00, current stock 24.
+Electral ORS Powder 21.8g (FDC) is an OTC oral rehydration salt in Rack R4-O2, MRP ₹21.50, current stock 65.
+Betadine 5% Ointment 20g (Win-Medicare) is an OTC ointment in Rack R5-D1, MRP ₹118.00, current stock 6 (Low Stock and Expired).
+Ciplox Eye/Ear Drops 10ml (Cipla) is a Schedule H drop in Rack R5-E2, MRP ₹19.60, current stock 0 (Out of Stock).
+Shelcal 500 Tablet (Calcium 500mg + Vitamin D3 250 IU, Torrent) is an OTC supplement in Rack R4-V1, MRP ₹144.30, current stock 38.
+Insulin Mixtard 30/70 Vial (Novo Nordisk) is a Schedule H injection stored in FRIDGE-1, MRP ₹164.50, GST 5%, current stock 12.
+Cotton Bandage & Gauze Roll (Surgicare) is an OTC surgical item in Rack R6-S3, MRP ₹35.00, GST 5%, current stock 45.
+
+3. Suppliers & Purchase Management
+Apollo Medico Distributors (Chennai, Phone: 9840011223, DL-20B-8812) has total purchases ₹18,500 and pending payment ₹4,200.
+Sri Murugan Pharma Agencies (Madurai, Phone: 9444055667, DL-20B-5531) has total purchases ₹12,400 and ₹0 pending.
+South India Surgicals & Drugs (Coimbatore, Phone: 9884277889, DL-21B-3309) has total purchases ₹7,800 and pending payment ₹1,500.
+
+4. Billing, GST & Prescription Rules
+The POS Billing system supports Cash, UPI, Card, and Credit payment modes with automatic GST calculation (5% or 12%) and printable Tax Invoices.
+Schedule H and Schedule H1 medicines require a valid doctor prescription (Rx) before dispensing.
+Every sale and purchase automatically updates stock quantities and records an entry in the Audit Log.
